@@ -25,7 +25,7 @@ ITE120
 ## Team Members and Roles
 - Kanravi Charoentanaset - (Account, My detail, My Order, Payment Method)
 - Chonlada Saetang - (Shop, Home, Contact)
-- Tunchanok - (Cart, Checkout)
+- Tunchanoke Kongpon - (Cart, Checkout)
 
 ## Screenshots
 - Home Page
